@@ -21,6 +21,7 @@ Cambiar nuestros nombres asociándolos a nuestro UO.
 Añadir foto a nuestro perfil de GitHub.
 
 2.Plantear un uso moderado de las reuniones de manera que sean ágiles y útiles.
+
 3.Intentar hablar con los demás equipos para hacer interoperable nuestras aplicaciones.        
 
 [Volver a home](https://github.com/Arquisoft/dede_es3a/wiki/Home)
