@@ -34,5 +34,6 @@ Esta es la primera reunión
 3. Trabajo por pares
 * Para evitar problemas en caso de abandono por parte de algún miembro del equipo todas las tareas serán encomendadas como mínimo a 2 miembros del equipo. 
 * La composición de estas parejas será rotatoria, de manera que todos terminemos trabajando con el resto de los miembros del equipo en algún momento.
+
 [Volver a home](https://github.com/Arquisoft/dede_es3a/wiki/Home)
 	
