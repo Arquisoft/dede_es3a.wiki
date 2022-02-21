@@ -10,7 +10,7 @@
 ## Trabajo próxima sesión (issues abiertos)
 1. Hay que crear el tablero automático de nuevo.
 2. Comienzo de la creación de la documentación.
-3. Ver el vídeo de las diapositivas respecto a documentación.
+3. Ver el vídeo de las diapositivas respecto a documentación ([Issue #11](https://github.com/Arquisoft/dede_es3a/issues/11)).
 	
 
 ## Revisión tareas reuniones anteriores
