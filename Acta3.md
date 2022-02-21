@@ -21,7 +21,7 @@ Cambiar nuestros nombres asociándolos a nuestro UO y añadir foto a nuestro per
 
 2.Plantear un uso moderado de las reuniones de manera que sean ágiles y útiles.
 
-3.Intentar hablar con los demás equipos para hacer interoperable nuestras aplicaciones.        
+3.Hablar con los demás equipos para hacer interoperable nuestras aplicaciones.        
 
 [Volver a home](https://github.com/Arquisoft/dede_es3a/wiki/Home)
 	
