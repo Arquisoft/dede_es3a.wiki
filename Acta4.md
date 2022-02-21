@@ -12,7 +12,7 @@
 2. Realizar individualmente los diagramas de secuencia.
 	
 ## Revisión tareas reuniones anteriores
-Se ha dado el visto bueno al apartado 1 de la documentación ([1. Introducción y metas](https://github.com/Arquisoft/dede_es3a/blob/uo271411-revision1/docs/01_introduction_and_goals.adoc)).
+Se ha dado el visto bueno al apartado 1 de la documentación ([1. Introducción y metas](https://github.com/Arquisoft/dede_es3a/blob/master/docs/01_introduction_and_goals.adoc)).
 
 ## Descripción decisiones tomadas
 1. Hemos establecido un modelo inicial de diagrama de contexto.
