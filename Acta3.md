@@ -16,9 +16,8 @@ Se va a seguir la misma metodología que en reuniones anteriores.
 
 ## Descripción decisiones tomadas
 1.Hemos creado un número considerable de Issues para:
-Poder obtener mayor información sobre documentación sobre las arquitecturas a usar en el proyecto.
-Cambiar nuestros nombres asociándolos a nuestro UO.
-Añadir foto a nuestro perfil de GitHub.
+Poder obtener mayor información sobre documentación sobre las arquitecturas a usar en el proyecto ([Issue #14](https://github.com/Arquisoft/dede_es3a/issues/14), [Issue #15](https://github.com/Arquisoft/dede_es3a/issues/15), [Issue #16](https://github.com/Arquisoft/dede_es3a/issues/16), [Issue #17](https://github.com/Arquisoft/dede_es3a/issues/17)).
+Cambiar nuestros nombres asociándolos a nuestro UO y añadir foto a nuestro perfil de GitHub ([Issue #18](https://github.com/Arquisoft/dede_es3a/issues/18)).
 
 2.Plantear un uso moderado de las reuniones de manera que sean ágiles y útiles.
 
