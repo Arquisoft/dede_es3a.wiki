@@ -9,7 +9,7 @@
 
 ## Trabajo próxima sesión (issues abiertos)
 1. Andrea se pondrá en contacto con Sofia para ver si va a participar o no en la asignatura.
-2. Alex cambiará el título del readme	
+2. Alex cambiará el título del readme (#1)	
 3. Tareas a realizar por todos los miembros del grupo:	
 * Incluir en el Readme los miembros del equipo
 * Mirar información de TypeScript y React 
