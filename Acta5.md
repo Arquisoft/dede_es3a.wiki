@@ -9,11 +9,12 @@
 
 ## Trabajo próxima sesión
 1. Corregir la versión inicial de la documentación tras la revisión en clase.
-**    - Punto 1
-> Descripcion de la aplicacion
-> Cambiar los requisitos funcionales
-> Poner un issue del diseño y corregirlo
-**    - Punto 2
+
+- Punto 1
+      > Descripcion de la aplicacion
+      > Cambiar los requisitos funcionales
+      > Poner un issue del diseño y corregirlo
+- Punto 2
 > Añadir punto 2 Restricciones técnicas: Herramientas para hacer los diagramas
 > Añadir caracteristica de limite de tiempo
 - Punto 3
