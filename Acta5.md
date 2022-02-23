@@ -1,5 +1,5 @@
 ## Fecha
-   21/02/2022
+   23/02/2022. Reunión realizada mediante Microsoft Teams. 
 
 ## Participantes
 >* Andrés Ángel González Granda - uo68216@uniovi.es
@@ -8,7 +8,25 @@
 >* Alejandro Del Gallego Moro - uo271411@uniovi.es
 
 ## Trabajo próxima sesión
-1. aaa
+1. Corregir la versión inicial de la documentación tras la revisión en clase.
+**    - Punto 1
+> Descripcion de la aplicacion
+> Cambiar los requisitos funcionales
+> Poner un issue del diseño y corregirlo
+**    - Punto 2
+> Añadir punto 2 Restricciones técnicas: Herramientas para hacer los diagramas
+> Añadir caracteristica de limite de tiempo
+- Punto 3
+> en el diagrama de contexto cambiar las flechas (POD devuelve)
+> Cambiar Usuario por Cliente
+- Punto 7
+> Cambiar la motivación y cambiar el diagrama (flecha de SOLID mal)
+- Punto 9
+> Quitar las imágenes de los logos
+- Punto 11
+> Dividir el punto en dos tablas
+
+
 2. bbb
 	
 ## Revisión tareas reuniones anteriores
