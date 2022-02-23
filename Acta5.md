@@ -9,15 +9,14 @@
 
 ## Trabajo próxima sesión
 1. Corregir la versión inicial de la documentación tras la revisión en clase.
-
-- Punto 1
-      > Descripcion de la aplicacion
-      > Cambiar los requisitos funcionales
-      > Poner un issue del diseño y corregirlo
-- Punto 2
-> Añadir punto 2 Restricciones técnicas: Herramientas para hacer los diagramas
-> Añadir caracteristica de limite de tiempo
-- Punto 3
+  - Punto 1
+      - Descripcion de la aplicacion
+      - Cambiar los requisitos funcionales
+      - Poner un issue del diseño y corregirlo
+  - Punto 2
+      - Añadir punto 2 Restricciones técnicas: Herramientas para hacer los diagramas
+      - Añadir caracteristica de limite de tiempo
+  - Punto 3
 > en el diagrama de contexto cambiar las flechas (POD devuelve)
 > Cambiar Usuario por Cliente
 - Punto 7
