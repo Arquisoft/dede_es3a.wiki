@@ -10,7 +10,7 @@
 ## Trabajo próxima sesión
 1. Javier y Alejandro terminar prototipos
 2. Comenzar a trabajar las funcionalidades mínimas decididas.
-3. Queda pendiente crearse cuentas en POD todos los miembros del grupo.
+3. Queda pendiente crearse cuentas en POD todos los miembros del grupo. #83
 	
 ## Revisión tareas reuniones anteriores
 Quedan pendientes algunos prototipos por crear
