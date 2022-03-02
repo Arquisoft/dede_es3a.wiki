@@ -9,7 +9,7 @@
 
 ## Trabajo próxima sesión
 1. Javier y Alejandro terminar prototipos
-2. Comenzar a trabajar las funcionalidades mínimas decididas.
+2. Todos los miembros: Comenzar a trabajar las funcionalidades mínimas decididas.
 3. Queda pendiente crearse cuentas en POD todos los miembros del grupo. [Issue #83](https://github.com/Arquisoft/dede_es3a/issues/83)
 	
 ## Revisión tareas reuniones anteriores
