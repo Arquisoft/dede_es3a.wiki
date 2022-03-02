@@ -16,11 +16,10 @@
 Quedan pendientes algunos prototipos por crear
 
 ## Descripción decisiones tomadas
-* Se ha decidido las pantallas que se realizarán inicialmente para el prototipo,
-junto con funcionalidades básicas. 
+* Las funcionalidades serán la acción de añadir a carrito y el login. 
 * Inicialmente solo estará directamente la opción de compra, todavía no se 
 implementará la de envío.
-* Se va a realizar carrito, login, home/página principal.
+* Se van a realizar las pantallas carrito, login, home/página principal.
 
 [Volver a home](https://github.com/Arquisoft/dede_es3a/wiki/Home)
 	
