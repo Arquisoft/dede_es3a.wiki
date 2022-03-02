@@ -8,13 +8,16 @@
 >* Alejandro Del Gallego Moro - uo271411@uniovi.es
 
 ## Trabajo próxima sesión
-1. 
+1. Javier y Alejandro terminar prototipos
+2. Comenzar a trabajar las funcionalidades mínimas decididas.
+3. Queda pendiente crearse cuentas en POD todos los miembros del grupo.
 	
 ## Revisión tareas reuniones anteriores
-Estaba pendiente el tema de la interoperabilidad. Se crea issue y se asigna a dos miembros del grupo.
+Quedan pendientes algunos prototipos por crear
 
 ## Descripción decisiones tomadas
-
+* Se decidirán los mínimos requisitos funcionales que debe tener el prototipo.
+* Se va a realizar carrito, login, home/página principal.
 
 [Volver a home](https://github.com/Arquisoft/dede_es3a/wiki/Home)
 	
