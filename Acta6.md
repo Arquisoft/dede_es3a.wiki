@@ -16,7 +16,10 @@
 Quedan pendientes algunos prototipos por crear
 
 ## Descripción decisiones tomadas
-* Se decidirán los mínimos requisitos funcionales que debe tener el prototipo.
+* Se ha decidido las pantallas que se realizarán inicialmente para el prototipo,
+junto con funcionalidades básicas. 
+* Inicialmente solo estará directamente la opción de compra, todavía no se 
+implementará la de envío.
 * Se va a realizar carrito, login, home/página principal.
 
 [Volver a home](https://github.com/Arquisoft/dede_es3a/wiki/Home)
