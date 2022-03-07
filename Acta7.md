@@ -11,9 +11,9 @@
 ## Trabajo próxima sesión
 1.Juntar partes Front-End y Back-End para presentarlo como prototipo de la Aplicación.
 
-2.Andrea y Javier Se crearán una cuenta en MongoDB para que Alejandro pueda compartir con ellos la Base de Datos.
+2.Andrea y Javier Se crearán una cuenta en MongoDB para que Alejandro pueda compartir con ellos la Base de Datos. (#90)
 
-3.Pequeños ajustes a la Documentación.
+3.Pequeños ajustes a la Documentación.(#64) (#63)
 	
 ## Revisión tareas reuniones anteriores
 Queda pendiente terminar 3 ventanas de Front-End (carrito,detalles del producto y ventala login), 
