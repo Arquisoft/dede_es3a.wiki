@@ -7,3 +7,4 @@
    * [Acta 15/02/2022](https://github.com/Arquisoft/dede_es3a/wiki/Acta4)
    * [Acta 21/02/2022](https://github.com/Arquisoft/dede_es3a/wiki/Acta5)
    * [Acta 02/03/2022](https://github.com/Arquisoft/dede_es3a/wiki/Acta6)
+   * [Acta 07/03/2022](https://github.com/Arquisoft/dede_es3a/wiki/Acta7)
