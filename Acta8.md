@@ -14,7 +14,7 @@
 * El nombrado de las constantes principales del Front-End será igual que el nombre de la
 propia clase para solucionar problemas con las exportaciones.
 * Uso de unos estilos comunes en casi todas las partes de la aplicación.
-* Se ha decidido el uso de https://mui.com/components/ para buscar componentes comunes
+* Se ha decidido el uso de https://mui.com/components/ para buscar componentes comunes.
 
 [Volver a home](https://github.com/Arquisoft/dede_es3a/wiki/Home)
 	
