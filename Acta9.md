@@ -15,7 +15,7 @@
 * Se ha decidido usar la siguiente página para buscar colores:
 https://casesandberg.github.io/react-color/
 * Colores principales: negro, blanco y azul
-* Carrito versión 0 con problemas de layout [pull request #98] (https://github.com/Arquisoft/dede_es3a/issues/98)
+* Carrito versión 0 con problemas de layout [pull request #99] (https://github.com/Arquisoft/dede_es3a/pull/99)
 
 [Volver a home](https://github.com/Arquisoft/dede_es3a/wiki/Home)
 	
