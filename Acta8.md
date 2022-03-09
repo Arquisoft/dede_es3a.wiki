@@ -1,5 +1,5 @@
 ## Fecha
-   09/03/2022. Reunión realizada en teams para resolver dudas. 
+   08/03/2022. Reunión realizada en teams para resolver dudas. 
 
 ## Participantes
 >* Andrea Auñón Antúnez - uo277876@uniovi.es
