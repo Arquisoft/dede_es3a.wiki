@@ -9,6 +9,7 @@
 1. Problemas con la navegación entre vistas. [Issue #94] (https://github.com/Arquisoft/dede_es3a/issues/94)
 2. Creación conjunta de la vista de carrito.
 3. Problema con los colores de los botones. [Issue #96] (https://github.com/Arquisoft/dede_es3a/issues/96)
+4. Problemas con el layout de carrito.
 
 ## Descripción de desarrollo
 * Se ha decidido usar la siguiente página para buscar colores:
