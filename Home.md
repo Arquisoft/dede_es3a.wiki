@@ -12,6 +12,6 @@
    * [Acta 09/03/2022](https://github.com/Arquisoft/dede_es3a/wiki/Acta09)   
    * [Acta 13/03/2022](https://github.com/Arquisoft/dede_es3a/wiki/Acta10)
    * [Acta 14/03/2022](https://github.com/Arquisoft/dede_es3a/wiki/Acta11)
-
+   * [Acta 28/03/2022](https://github.com/Arquisoft/dede_es3a/wiki/Acta12)
 ## Decisiones arquitectónicas
    * [Acta](https://github.com/Arquisoft/dede_es3a/wiki/Decisiones-arquitect%C3%B3nicas)
