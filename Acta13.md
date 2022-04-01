@@ -11,6 +11,6 @@ y una puesta en común, pero no se ha avanzado. Queda pendiente.
 * LogIn y Mis pedidos implementadas, la primera por Javier y la segunda por Andrea.
 * Se ha decidido revisar también el despliegue debido al bloqueo con POD.
 * Javier ha realizado un filtro para la ventana principal de la aplicación.
-* Puntos de la documentación actualizados. Queda pendiente el 3.2.
+* Puntos de la documentación actualizados por Andrea. Queda pendiente el 3.2.
 
 [Volver a home](https://github.com/Arquisoft/dede_es3a/wiki/Home)
