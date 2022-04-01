@@ -5,6 +5,10 @@
 >* Andrea Auñón Antúnez - uo277876@uniovi.es
 >* Javier Lopez de Juan - uo271447@uniovi.es
 
+## PPrincipal motivo:
+* Actualización de las implementaciones del Front-End
+* Problemas con POD (Issue #150 )
+
 ## Problemas encontrados e implementaciones:
 * Implementación de POD. Se ha intentado una investigación por separado
 y una puesta en común, pero no se ha avanzado. Queda pendiente.
