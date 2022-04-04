@@ -13,7 +13,7 @@
 * Tests de Webapp -> Sofia 
 * Tests de restapi -> Sofia 
 * Tema de API de cálculo de costes -> Andrés
-* Arreglar problema del package (desapareció el comando de los test en ambas carpetas)
+* Arreglar problema del package (desapareció el comando de los test en ambas carpetas) -> Andrea
 * Actualizar la documentación (los cambios hechos no se han integrado) 
 * Implementación de la funcionalidad de Mis pedidos -> Pendiente
 * Login separado de POD en la propia aplicación -> Javier y Álex
