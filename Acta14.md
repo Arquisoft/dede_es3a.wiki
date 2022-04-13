@@ -17,7 +17,7 @@
 * Actualizar la documentación (los cambios hechos no se han integrado) 
 * Implementación de la funcionalidad de Mis pedidos -> Pendiente
 * Login separado de POD en la propia aplicación -> Javier y Álex
-* Filtro de detalles y colores en Detalles -> Pendiente
+* Filtro de tallas y colores en Detalles -> Pendiente
 
 ## Descripción decisiones tomadas
 
