@@ -10,7 +10,7 @@
 * Abandono de un integrante del grupo. Se delegan sus tareas:
   - Andrea: Test Webapp
   - Javier: Test restapi
-* Problemas en el funcionamiento del grupo entre los integrantes.
+* Problemas en el funcionamiento del grupo.
 * Pendiente reunión junto con acta.
 * Priorización de funcionalidades: listar pedidos, sacar la dirección del POD y tests. Las demás quedan pendiente de 
 hablar entre los integrantes del grupo.
