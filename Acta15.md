@@ -11,7 +11,7 @@
   - Andrea: Test Webapp
   - Javier: Test restapi
 * Problemas en el funcionamiento del grupo.
-* Pendiente reunión junto con acta.
+* Pendiente reunión junto con acta de los miembros del equipo, URGENTE.
 * Priorización de funcionalidades: listar pedidos, sacar la dirección del POD y tests. Las demás quedan pendiente de 
 hablar entre los integrantes del grupo.
 
