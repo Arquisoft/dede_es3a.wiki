@@ -8,14 +8,10 @@
 >* Javier Lopez de Juan - uo271447@uniovi.es
 
 ## Revisión:
-* Abandono de un integrante del grupo. Se delegan sus tareas:
-  - Andrea: Test Webapp
-  - Javier: Test restapi
-* Problemas en el funcionamiento del grupo.
-* Pendiente reunión junto con acta de los miembros del equipo, URGENTE.
-* Priorización de funcionalidades: listar pedidos, sacar la dirección del POD y tests. Las demás quedan pendiente de 
-hablar entre los integrantes del grupo.
-
+* PRIORIDAD: Relacionar la función de obtener dirección del POD con Backend -> Alejandro.
+* Buscar API para cálculo de costes de envío -> Javier y Andrea.
+* Posible funcionalidad prioritaria: Añadir roles administrador y usuario, poder añadir un producto en caso de administrador -> Javier, Alejandro y Andrea.
+* Implementación de los test de Webapp para 22/04/22 -> Andrea y Javier.
 
 [Volver a home](https://github.com/Arquisoft/dede_es3a/wiki/Home)
 	
