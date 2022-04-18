@@ -12,6 +12,7 @@
 * Buscar API para cálculo de costes de envío -> Javier y Andrea.
 * Posible funcionalidad prioritaria: Añadir roles administrador y usuario, poder añadir un producto en caso de administrador -> Javier, Alejandro y Andrea.
 * Implementación de los test de Webapp para 22/04/22 -> Andrea y Javier.
+* Revisar funcionamiento test restapi -> Javier y Alejandro.
 
 [Volver a home](https://github.com/Arquisoft/dede_es3a/wiki/Home)
 	
