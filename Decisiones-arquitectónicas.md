@@ -2,7 +2,7 @@
    21/03/2022. Creación.
 
 ## Decisiones:
-* Despliegue en Heroku.  
+* Despliegue en Heroku. Puesta en común con algún otro grupo.
 * Uso de un repositorio de imágenes a parte para optimizar el almacenamiento.
 * Uso de una Base de datos Atlas (MongoDB) por conocimiento de otras asignaturas.
 
