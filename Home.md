@@ -1,6 +1,6 @@
-# ¡ Bienvenidos al Wiki de dede_es3a !📖
+# ¡👟Bienvenidos al Wiki de dede_es3a👟!📖
 
-## Actas de las reuniones
+## 📚Actas de las reuniones📚
    * [Acta 05/02/2022](https://github.com/Arquisoft/dede_es3a/wiki/Acta01)
    * [Acta 07/02/2022](https://github.com/Arquisoft/dede_es3a/wiki/Acta02)
    * [Acta 12/02/2022](https://github.com/Arquisoft/dede_es3a/wiki/Acta03)
@@ -18,5 +18,5 @@
    * [Acta 15/04/2022](https://github.com/Arquisoft/dede_es3a/wiki/Acta15)
    * [Acta 18/04/2022](https://github.com/Arquisoft/dede_es3a/wiki/Acta16)
    * [Acta 25/04/2022](https://github.com/Arquisoft/dede_es3a/wiki/Acta17)
-## Decisiones arquitectónicas
+## 👷Decisiones arquitectónicas👷
    * [Acta](https://github.com/Arquisoft/dede_es3a/wiki/Decisiones-arquitect%C3%B3nicas)
