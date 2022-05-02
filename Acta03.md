@@ -1,17 +1,17 @@
 ## Fecha
    12/02/2022
 
-## Participantes
+## Participantes 👭
 >* Andrés Ángel González Granda - uo68216@uniovi.es
 >* Andrea Auñón Antúnez - uo277876@uniovi.es
 >* Javier Lopez de Juan - uo271447@uniovi.es
 >* Alejandro Del Gallego Moro - uo271411@uniovi.es
 
-## Trabajo próxima sesión (issues abiertos)
+## Trabajo próxima sesión (issues abiertos) 📚
 1. Ver toda la información de las arquitecturas a utilizar en el proyecto.
 2. Intentar avanzar lo máximo que se pueda en la documentación.
 	
-## Revisión tareas reuniones anteriores
+## 🔎 Revisión tareas reuniones anteriores 🔎
 Se va a seguir la misma metodología que en reuniones anteriores.
 
 ## Descripción decisiones tomadas
