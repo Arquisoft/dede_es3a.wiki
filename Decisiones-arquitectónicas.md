@@ -5,7 +5,8 @@
 * Despliegue en Heroku. Hemos decidido realizar el despliegue en heroku, ya que en el foro de la asignatura, 
   otros alumnos han aportado información sobre su uso. Además de eso, no decidimos usar AWS ya que no disponíamos 
   de una cuenta.
-* Uso de un repositorio de imágenes a parte para optimizar el almacenamiento.
+* Uso de un repositorio de imágenes a parte para optimizar el almacenamiento, y, para evitar la dependencia de enlaces a sitios web externos a nuestra 
+  aplicación.
 * Uso de una Base de datos Atlas (MongoDB). Ya que el equipo cuenta con una experiencia previa en el manejo de 
   esta, gracias a que ha sido la Base de datos utilizada en otra asignatura.
 * Uso de MaterialUI . Hemos decidido usar MaterialUI debido a su fácil importación de componentes, 
