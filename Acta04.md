@@ -1,17 +1,17 @@
 ## Fecha
    15/02/2022
 
-## Participantes
+## Participantes👭
 >* Andrés Ángel González Granda - uo68216@uniovi.es
 >* Andrea Auñón Antúnez - uo277876@uniovi.es
 >* Javier Lopez de Juan - uo271447@uniovi.es
 >* Alejandro Del Gallego Moro - uo271411@uniovi.es
 
-## Trabajo próxima sesión
+## Trabajo próxima sesión 📚
 1. Terminar apartados restantes de la documentación para realizar una revisión general el fin de semana y terminar de subir todo al repositorio.
 2. Realizar individualmente los diagramas de secuencia.
 	
-## Revisión tareas reuniones anteriores
+##🔎 Revisión tareas reuniones anteriores🔎
 Se ha dado el visto bueno al apartado 1 de la documentación ([1. Introducción y metas](https://github.com/Arquisoft/dede_es3a/blob/master/docs/01_introduction_and_goals.adoc)).
 
 ## Descripción decisiones tomadas
