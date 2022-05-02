@@ -1,7 +1,7 @@
 ## Fecha
    15/04/2022. Reunión realizada en teams por problemas en el desarrollo.
 
-## Participantes
+## Participantes  👭 
 >* Andrea Auñón Antúnez - uo277876@uniovi.es
 >* Javier Lopez de Juan - uo271447@uniovi.es
 >* Hugo Lebredo
