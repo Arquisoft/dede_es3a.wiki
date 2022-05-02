@@ -1,13 +1,13 @@
 ## Fecha
    23/02/2022. Reunión realizada mediante Microsoft Teams. 
 
-## Participantes
+## Participantes 👭
 >* Andrés Ángel González Granda - uo68216@uniovi.es
 >* Andrea Auñón Antúnez - uo277876@uniovi.es
 >* Javier Lopez de Juan - uo271447@uniovi.es
 >* Alejandro Del Gallego Moro - uo271411@uniovi.es
 
-## Trabajo próxima sesión
+## Trabajo próxima sesión 📚
 1. Corregir la versión inicial de la documentación tras la revisión en clase. 
   - Punto 1 [Issue #63](https://github.com/Arquisoft/dede_es3a/issues/63). Se encargarán Alejandro y Javier.
       - Descripcion de la aplicacion
@@ -34,7 +34,7 @@
 
 5. Diseño preliminar de la interfaz de usuario. Se crearán esbozos en papel con el diseño de las principales pantallas de la aplicación para la siguiente reunión. ([Issue #67](https://github.com/Arquisoft/dede_es3a/issues/67). Colaborarán todos los miembros del equipo.
 	
-## Revisión tareas reuniones anteriores
+## 🔎 Revisión tareas reuniones anteriores 🔎
 Estaba pendiente el tema de la interoperabilidad. Se crea issue y se asigna a dos miembros del grupo.
 
 ## Descripción decisiones tomadas
