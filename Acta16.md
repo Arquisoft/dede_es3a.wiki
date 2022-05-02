@@ -1,7 +1,7 @@
 ## Fecha
    18/04/2022. Reunión presencial.
 
-## Participantes
+## Participantes  👭 
 >* Alejandro Del Gallego Moro - uo271411@uniovi.es
 >* Andrea Auñón Antúnez - uo277876@uniovi.es
 >* Javier Lopez de Juan - uo271447@uniovi.es
