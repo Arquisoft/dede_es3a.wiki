@@ -11,7 +11,7 @@
 1. Terminar apartados restantes de la documentación para realizar una revisión general el fin de semana y terminar de subir todo al repositorio.
 2. Realizar individualmente los diagramas de secuencia.
 	
-##🔎 Revisión tareas reuniones anteriores🔎
+## 🔎 Revisión tareas reuniones anteriores🔎
 Se ha dado el visto bueno al apartado 1 de la documentación ([1. Introducción y metas](https://github.com/Arquisoft/dede_es3a/blob/master/docs/01_introduction_and_goals.adoc)).
 
 ## Descripción decisiones tomadas
